@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Facciones de Warcraft - Inicio</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- URL pública (pon aquí la URL de GitHub Pages después de publicar):
+       https://tuusuario.github.io/warcraft-facciones/ -->
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <img src="images/logo.svg" alt="Logo Warcraft" class="logo" />
+      <nav aria-label="Menú principal">
+        <ul class="menu">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="alianza.html">Alianza</a></li>
+          <li><a href="horda.html">Horda</a></li>
+          <li><a href="razas.html">Razas</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="principal" role="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title">Facciones de Warcraft</h1>
+      <p>Explora la historia, razas y símbolos de la Alianza y la Horda en Azeroth.</p>
+      <a class="boton" href="razas.html">Ver razas</a>
+      <!-- Badge posicionado con position:absolute para demostrar uso -->
+      <div class="badge" aria-hidden="true">Modo oscuro</div>
+    </section>
+
+    <section class="destacados" aria-label="Destacados">
+      <article class="card alianza" aria-labelledby="alianza-title">
+        <h2 id="alianza-title">La Alianza</h2>
+        <img src="images/alianza.svg" alt="Símbolo de la Alianza" />
+        <p>Razas que valoran la justicia, el honor y la cooperación.</p>
+        <a href="alianza.html" class="boton">Detalles</a>
+      </article>
+
+      <article class="card horda" aria-labelledby="horda-title">
+        <h2 id="horda-title">La Horda</h2>
+        <img src="images/horda.svg" alt="Símbolo de la Horda" />
+        <p>Fuerza, honor y supervivencia —una coalición de razas poderosas.</p>
+        <a href="horda.html" class="boton">Detalles</a>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <p>© 2025 Facciones de Warcraft — Creado por Alex Bravo</p>
+  </footer>
+</body>
+</html>
